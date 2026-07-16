@@ -4,7 +4,7 @@
 
 ### Backend Systems • Security Engineering
 
-Building scalable backend systems, security-focused infrastructure, and intelligent retrieval architectures.
+I build scalable backend systems, security-focused infrastructure, and intelligent retrieval architectures.
 
 <br>
 
